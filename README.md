@@ -68,7 +68,7 @@ Skills are instruction sets Claude loads when a task calls for them. Some trigge
 </details>
 
 <details>
-<summary><strong>productivity</strong> (8)</summary>
+<summary><strong>productivity</strong> (9)</summary>
 
 | Skill | What it does | Trigger |
 | --- | --- | --- |
@@ -78,6 +78,7 @@ Skills are instruction sets Claude loads when a task calls for them. Some trigge
 | `grilling` | Grill the user relentlessly about a plan, decision, or idea. | `/grilling`, or automatically when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases. |
 | `handoff` | Compact the current conversation into a handoff document for another agent to pick up. | `/handoff` only (never auto-invoked) |
 | `second-opinion` | Get a second opinion from Opus on the hard question in this conversation; assembles the briefing from context and relays the answer. | `/second-opinion` only (never auto-invoked) |
+| `sharpen` | Make a task deeper, not bigger, then rewrite the prompt. | `/sharpen` only (never auto-invoked) |
 | `teach` | Teach the user a new skill or concept, within this workspace. | `/teach` only (never auto-invoked) |
 | `writing-for-agents` | Writing documents for agents. | `/writing-for-agents`, or automatically when creating or editing skills, or modifying AGENTS.md or CLAUDE.md. |
 
@@ -140,4 +141,5 @@ The [setup guide](docs/setup.md) has the full walkthrough: conventions, statusli
 
 - Skills imported from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT). See `upstream.json` and `THIRD_PARTY_NOTICES.md`.
 - `bro` is imported from [luchasarie/bro-skill](https://github.com/luchasarie/bro-skill) (MIT). Licence kept in `skills/productivity/bro/LICENSE`; see `upstream.json` and `THIRD_PARTY_NOTICES.md`.
+- `sharpen` is imported from [cursor/plugins](https://github.com/cursor/plugins) (MIT, pstack). Licence kept in `skills/productivity/sharpen/LICENSE`; see `upstream.json` and `THIRD_PARTY_NOTICES.md`.
 - Coding principles in the conventions are condensed from [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) (MIT per its skill frontmatter); the full text is in `docs/karpathy-guidelines.md`.
