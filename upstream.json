@@ -161,5 +161,15 @@
     "local_changes": [
       "Only SKILL.md, scripts/ and the repo-root Apache-2.0 LICENSE copied; README.md and SECURITY.md omitted (upstream-status.sh will report this as locally changed)"
     ]
+  },
+  {
+    "skill": "sharpen",
+    "domain": "productivity",
+    "source_repo": "https://github.com/cursor/plugins",
+    "source_path": "pstack/skills/sharpen",
+    "commit": "eae858f3b0c8f6feb1cc2b37095d13133261fc58",
+    "local_changes": [
+      "Only SKILL.md and the pstack/LICENSE copied (upstream-status.sh will report the LICENSE as locally added)"
+    ]
   }
 ]

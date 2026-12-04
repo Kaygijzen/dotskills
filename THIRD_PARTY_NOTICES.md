@@ -69,3 +69,7 @@ SOFTWARE.
 `skills/productivity/caveman-compress` is imported from <https://github.com/juliusbrussee/caveman> at commit `3dc497a`. Only `SKILL.md`, `scripts/` and `LICENSE` were copied; provenance and local edits are recorded in `upstream.json`. Copyright 2026 Julius Brussee. Licensed under the Apache License, Version 2.0; the full text is kept in `skills/productivity/caveman-compress/LICENSE`. The files are unmodified.
 
 The skill needs `python3`, and its scripts send the text of the file you compress to a model provider (the `claude` CLI, the Anthropic API or an OpenAI-compatible endpoint).
+
+## cursor/plugins
+
+`skills/productivity/sharpen` is imported from <https://github.com/cursor/plugins> (`pstack/skills/sharpen`) at commit `eae858f`. Only `SKILL.md` and the `pstack/LICENSE` were copied; provenance is recorded in `upstream.json`. Copyright 2026 Lauren Tan. Licensed under the MIT License; the full text is kept in `skills/productivity/sharpen/LICENSE`. The skill is unmodified.
