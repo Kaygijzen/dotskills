@@ -1,6 +1,6 @@
 ---
 name: pr
-description: "Write a pull request body. Use when writing a PR body."
+description: "Write or update a pull request body. Use when opening a PR, or when changing an existing PR's description: adding a section, answering a reviewer, correcting a fact."
 model: sonnet
 ---
 
@@ -8,6 +8,8 @@ Use this template for writing the PR body:
 
 ```markdown
 ## Summary
+
+<one sentence: the problem in today's code that this change fixes>
 
 <diagram, diff-sketch, or tree>
 
@@ -33,7 +35,11 @@ Use this template for writing the PR body:
 
 Skip all preambles and keep prose brief. Keep the whole body under 4000 characters: Azure DevOps rejects longer descriptions. Include only commands the reviewer can run. Use the user's domain language from `GLOSSARY.md`.
 
+Take every statement about how the code behaves today, old or new, from the code itself, and keep the `file:line` you read it at. Work items, `AGENTS.md` and earlier PR bodies are leads to check, not sources.
+
 ### Summary
+
+Open with the reason: what is wrong or missing in the current code, in the reader's terms. A work item number is a link, not a reason.
 
 Pick the smallest view that makes the key point clear.
 
@@ -195,3 +201,5 @@ Example:
 Write the body to a file in the OS temp dir (`$TMPDIR`, else `/tmp`; `%TEMP%` on Windows). Treat it as a living file: when new facts arrive, such as a check the user ran or a review finding, update it there. After every write, measure it with `wc -c`, cut it back under the cap if needed, and report the path and the count.
 
 When the user asks you to open the PR, use the host's CLI with the file (`gh pr create --body-file <file>`). If the CLI can't create it, give the user the host's PR-create URL and the file path to paste from. For Azure DevOps: `<repo-url>/pullrequestcreate?sourceRef=<branch>&targetRef=<base>`.
+
+To update an existing PR, start from its current body: fetch it into the file, edit there, measure, then write it back (`gh pr edit --body-file <file>`; on Azure DevOps the MCP `repo_pull_request_write` update with the file's content).
